@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+downloads/
+*.json
+*.csv
+*.tsv
+*.log
+list.txt
+tmp/
+.tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+
+# Streamlit
+.streamlit/
+
+# Git
+.git/
