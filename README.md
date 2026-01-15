@@ -259,7 +259,7 @@ If this tool helped you, consider:
 
 - **Issues:** [GitHub Issues](https://github.com/SoraSleep/suno-downloader/issues)
 - **Discussions:** [GitHub Discussions](https://github.com/SoraSleep/suno-downloader/discussions)
-- **Telegram:** [@slow_rda](https://t.me/slow_rda)
+
 
 ---
 
